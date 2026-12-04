@@ -1,6 +1,6 @@
 # Gent for Kiro Crew
 
-This repository holds the Kiro Crew app manifest for [Gent](https://github.com/[YOUR GITHUB NAME]/gent), a butler for your coding agents.
+This repository holds the Kiro Crew app manifest for [Gent](https://github.com/davidkny22/gent), a butler for your coding agents.
 
 Gent is a desktop application for Windows that watches every Kiro CLI session on the machine.
 While you are away, it answers an agent's routine permission prompts and questions for you, brings you only the questions that are yours to decide, and corrects or stops an agent that drifts from what you asked.
