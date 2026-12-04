@@ -1,0 +1,12 @@
+{
+  "name": "gent",
+  "version": "0.1.0",
+  "displayName": "Gent",
+  "description": "Gent is one desktop application that watches the coding agents working for one person and acts for that person at the moments an agent stops.",
+  "author": "David",
+  "license": "AGPL-3.0-only",
+  "minKiroCrewVersion": "0.16.0",
+  "resources": "app",
+  "lifecycle": "app",
+  "platform": { "os": ["windows"], "installMode": "client" }
+}
